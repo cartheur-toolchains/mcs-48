@@ -32,6 +32,9 @@ The wrapper explicitly clears Make's inherited `DEBUG` setting, so a host
 environment cannot accidentally turn a word such as `release` into a GCC input
 file.
 
+The native MCS-48 simulator is µCsim's `ucsim_i8048`; installation and the
+automated reset-path check are documented in [docs/BUILD.md](docs/BUILD.md).
+
 The original DOS/CP-M archive collection remains historical reference material
 in Petster and is not copied here; it is excluded from the executable
 toolchain.
