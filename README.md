@@ -33,8 +33,7 @@ environment cannot accidentally turn a word such as `release` into a GCC input
 file.
 
 The original DOS/CP-M archive collection remains historical reference material
-in Petster and is not copied here. [Historical tools](docs/HISTORICAL-TOOLS.md)
-records the reference copies and why they are excluded from the executable
+in Petster and is not copied here; it is excluded from the executable
 toolchain.
 
 The first firmware acceptance rule is: assemble the same source with two
