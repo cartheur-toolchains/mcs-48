@@ -1,0 +1,9 @@
+# Temporary extraction and DOS/CP-M runtime workspace
+work/
+local/
+
+# Generated firmware and programmer read-back files are tracked only through
+# an explicit release manifest under releases/.
+releases/**/*.bin
+releases/**/*.hex
+releases/**/*.sha256

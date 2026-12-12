@@ -1,0 +1,3 @@
+[submodule "toolchains/asm48"]
+	path = toolchains/asm48
+	url = https://github.com/daveho/asm48.git
